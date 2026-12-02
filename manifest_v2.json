@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "979820261201",
+    "restype": "watchface",
+    "name": "Ceramic Dial · 瓷盘双针",
+    "description": "专为小米手环 9（陶瓷版 / 标准版 / NFC 版）设计的暖象牙瓷盘双针表盘。采用 12 刻度精细表盘配朱红 12 点标记与圆心红帽，清晰整合星期日期、实时步数与胶囊电量进度条。全矢量 4× 超采样渲染与 R96 全胶囊防溢边裁剪，仅 144 KB 轻量流畅。",
+    "preview": [
+      "media/preview_0.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "TODO_ASTROBOX_UNIQUE_NAME",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/ceramic_dial.bin",
+      "versionCode": 100
+    }
+  }
+}
